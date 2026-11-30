@@ -63,6 +63,11 @@ gradcam.py            Grad-CAM attribution
 per_class_iou.py      segmentation metrics
 inference_time.py     timing benchmarks
 requirements.txt      dependencies
+inspectswarm/         v2.0 package: shared class order, vision, ultrasonic and swarm code
+experiments/          v2.0 experiment scripts, one per study
+results_v2/           v2.0 results as JSON with run manifests, tables and figures
+audit/                scripts that verify and correct the v1.0 class order
+tests/                pytest suite
 ```
 
 ## Requirements
